@@ -35,7 +35,7 @@
     Indica onde o elemento termina ---neste caso, onde fica o fim do <br>
     parágrafo. falhar em incluir o fechamento de uma tag é um erro <br>
     comum para iniciantes e pode levar a resultados estranhos.</li>
-    <li><b>O conteúdo:></b>Este é o conteúdo do elemento, que neste caso é <br>
+    <li><b>O conteúdo:</b>Este é o conteúdo do elemento, que neste caso é <br>
     somente texto.</li>
     <li><b>O elemento:</b>A tag de abertura , mais a tag de fechamento, mais o<br>
     conteúdo, é igual ao elemento.</li>
@@ -88,11 +88,11 @@
     agrupamentos de conteúdo. Um elemento inline não fará com que uma nova linha apareça no<br>
     documento: os elementos inline gralmente aparecem dentro de um parágrafo de texto, por <br>
     exemplo: um elemento &lt;a&gt;(hyperlink) ou elementos de ênfase como &lt;em&gt; ou &lt;strong&gt;.</li>
-    <p></p>Veja o seguinte exemplo:</p.>
+    <p>Veja o seguinte exemplo:</p>
     <p>O elemetento <em>&lt;em&gt;</em> é inline, então como você pode ver abaixo, os três primeiros elementos ficam na<br>
     mesma linha uns dos utros sem espaço entre eles. O<em>&lt;p&gt;</em>, por outro lado, é um elemento em bloco,<br>
     então cada elementto aparece em uma nova linha, com espaço acima e abaixo de cada um (o <br>
-    espaçamento é devido à <em>estiliza~ção CSS</em>padrão que o browser aplica aos parágrafos).
+    espaçamento é devido à <em>estilização CSS</em>padrão que o browser aplica aos parágrafos).
     </p>
     <h3><strong>Elementos Vazios</strong></h3>
     <p>Nem todos os elementos seguem o parão acima de ; tag de abertura, conteúdo , tag de fechamento.<br>
@@ -126,7 +126,7 @@
     </ul>
     <p>Edite a linha abaixo na área de Entrada para transformá-la em um link para o seu site favorito.</p>
     <ol>
-    <li>Primeiro, adicione o elemento <em>&lt;a&gt;.</li>
+    <li>Primeiro, adicione o elemento <em>&lt;a&gt;</em></li>
     <li>Segundo, adicione o atributo <em>href</em>e o atributo <em>title</em></li>
     <li>Por último, especifique o atributo <em>target</em>para abrir o link em uma nova aba.</li>
     </ol>
@@ -157,7 +157,7 @@
     </p>
     <p>No entanto, assim que adicionamos o atributo<em>title</em>,neste elemento, a marcação resultará em erro:<br>
     <p>Neste ponto, o navegador irá interpretar errado sua marcação, de modo a pensar que o atributo<br>
-    <em></em>title</em> trata-se, na verdade, de três atributos: o atributo <em>title</em> com o valor "The", e dois atributos<br>
+    <em>title</em> trata-se, na verdade, de três atributos: o atributo <em>title</em> com o valor "The", e dois atributos<br>
     boleanos, <em>Mozilla</em> e <em>homepage</em>. Esta obviamente não era a intenção e irá causar erros ou um<br>
     comportamento inesperado no código, assim como visto no exemplo abaixo. Tente colocar o mouse<br>
     em cima do link para visualizar qual é o título que aparece!
@@ -176,12 +176,12 @@
     isso irá quebrar:</p>
     <h3><strong>Anatomia de um documento HTML</strong></h3>
     <p>Já vimos os conceitos básicos dos elementos individuais do HTML, mas eles não são muito úteis <br>
-    sozinhos, Vamos aprender co<mo estes elementos individuais são combinados entre si para criar uma <br>
+    sozinhos, Vamos aprender como estes elementos individuais são combinados entre si para criar uma <br>
     página HTML inteira:<br>
     Neste código nós temos:
     </p>
     <ol>
-    <li><em>&lt;!Doctype html&gt;</em>: Odoctype. Nas névoas do tempo, quando o HTML era recente (por volta de <br>
+    <li><em>&lt;!DOCTYPE html&gt;</em>: Odoctype. Nas névoas do tempo, quando o HTML era recente (por volta de <br>
     1991/2), doctypes funcionavam como links para uma série de regras as quais uma página HTML<br>
     tinha que seguir para ser considerada uma página com um bom HTML,o que poderia significar a <br>
     verificação automática de erros e outras coisas úteis. Ele costumava ser assim:</li>
@@ -197,7 +197,9 @@
     página que você quer que apareça nos resultados de busca, o CSS para estilizar o conteúdo da página <br>
     (apesar de ser recomendado faze-lo num aquivo separado), declaração de conjunto de <br>
      caracteres, e etc. Você aprenderá mais sobre isso no próximo artigo da série..</li>
-    <li>&lt;title&gt;&lt;/title&gt;: O elemento &lt;title&gt; Este elemento define o tipo da codificação dos caracteres que o<br>
+    <li>&lt;title&gt;&lt;/title&gt;: O elemento &lt;title&gt;Isto define o título de sua página, que aparecerá na guia do navegador na qual a página está carregada <br>
+        e é usado para descrevê-la quando for salva nos favoritos.</li>
+    <li>&lt;meta charset="UTF-8"&gt;: O elemento &lt;meta charset="UTF-8"&gt; define o tipo da codificação dos caracteres que o<br>
     seu documento deve usar, neste caso , para o tipo UTF-8, que inclui a maioria dos caracteres das <br>
     linguas humanas escritas. Essencialmente, ele consegue lidar com qualquer tipo de conteúdo <br>
     textual que você puder colocar no documento. Não há motivos para não indicar essa informação<br>
@@ -226,11 +228,14 @@
     <li>Edite o conteúdo do parágrafo para incluir algum texto sobre algo de seu interesse.</li>
     <li>Faça com que todas as palavras importantes sejam destacadas em negrito, colocando-as dentro <br>
     da tag de abertura &lt;strong&gt; e da tag de fechamento &lt;/strong&gt; .</li>
+
     <li>Adicione um link ao seu parágrafo, conforme explicado anteriormente neste artigo.</li>  
+        <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax#sum%C3%A1rio">Link para referência que foi usado </a>
     <li>conforme explicado anteriormente no artigo. Você receberá pontos de bônus se conseguir <br>
     vincular a uma imagem diferente (localmente no seu computador ou em outro lugar da web).</li>
     <p>Caso você cometa um erro, você poderá desfazê-lo usando o botão Resetar. Caso você realmente
     não saiba como fazer, pressione o botão Mostrar solução para ver a resposta.</p>
+
     <h3><strong>Espaços em branco no HTML</strong></h3>
     <p>Nos exemplos anteriores, você pode ter percebido a presença de espaços em branco nos códigos — <br>
     isto não é necessário; os dois trechos de códigos a seguir são equivalentes<br>
@@ -265,8 +270,5 @@
 <!-- <p>Eu estou!, aproveitando o comentário rs , foi legal fazer o exercício e fico feliz que sinto que estou aprendendo pouco a pouco, se você leu até aqui, que Deus 
     te abençoe.
 </p> -->
-
-
-        </p>
     </body>
 </html>
