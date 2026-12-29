@@ -1,11 +1,272 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Primeiro Site</title>
+    <title>Meu Primeiro Site iniciando com HTML - aprendendo desenvolvendo web | MDN</title>
+    
 </head>
 <body>
-    <h1>Meu primeiro Site</h1>
-</body>
+    <h1><strong>Meu primeiro Site Iniciando com HTML</strong></h1>
+    <p>"Neste artigo nós abordamos os princípios básicos do HTML, para você começar.
+    Definimos os elementos,  atributos e todos os outros termos importantes que você possa
+     ter ouvido e onde eles se encaixam na linguagem. Também mostramos como um elemento HTML é estruturado, como uma página HTML típica é estruturada e explicamos outras
+     importantes características básicas da linguagem. Ao longo do caminho, nós brincaremos com 
+     um pouco de HTML, para despertar seu interesse!</p>
+    <h2><strong>O que é HTML?</strong></h2>
+    <p><em>HTML</em> (HyperText Markup Language) não é uma linguagem de programção, é uma linguagem de marcação utilizada para dizer ao seu navegador como estruturar a página web desejar que 
+    seja. <b>HTML</b> consiste em uma série de <em>Elementos</em> que você usa para anexar, envolver ou marcar diferentes partes do conteúdo 
+    para que apareça ou aja de uma certa maneira. O fechamento das <em>tags</em> pode transformar uma parte do conteúdo  dentro do elemento em um link 
+    para direcionar à uma outra página web, colocar as palavras em <em>itálico</em>, e assim por diante. Por exemplo observe o conteúdo a seguir:
+    </p>
+    <p><em>Meu gato é muito mal-humorado</em></p>
+    <p> Se nós quisermos que a linha permaneça, nós podermos especificar que é um parágrafo, fechando-a com
+    a elemento de parágrafo &lt;p&gt;</p>
+    <h2><strong>Anatomia de um elemento HTML</strong></h2>
+    <p>Vamos explorar nosso elemento parágrafo um pouco mais:</p>
+    <p>As partes principais de elemento são:</p>
+    <ol>
+    <li><b>Tag de abertura:</b> Consiste no nome do elemento (neste caso: p), <br>
+    envolvido entre <b>parênteses angulares</b> de abertura e fechamento.<br>
+    Isso indica onde o elemento começa, ou inicia a produzir efeito--<br>
+    neste caso, onde o parágrafo se inicia.</li>
+    <li><b>Tag de fechamento:</b>É o mesmo que a tag de abertura, exceto <br>
+    que este inclui uma barra diagonal antes do nome do elemento.<br>
+    Indica onde o elemento termina ---neste caso, onde fica o fim do <br>
+    parágrafo. falhar em incluir o fechamento de uma tag é um erro <br>
+    comum para iniciantes e pode levar a resultados estranhos.</li>
+    <li><b>O conteúdo:></b>Este é o conteúdo do elemento, que neste caso é <br>
+    somente texto.</li>
+    <li><b>O elemento:</b>A tag de abertura , mais a tag de fechamento, mais o<br>
+    conteúdo, é igual ao elemento.</li>
+    </ol>
+
+    <h3><strong>Aprendizado ativo: Criando seu primeiro<br>
+    elemento HTML </strong></h3>
+
+    <p>Edite a linha abaixo na área Entrada colocando-as entre as tags <em>&lt;em&gt;</em>e<br>
+    <em>&lt;em&gt;</em>(adicione o <em>&lt;em&gt;</em> antes para abrir o elemento, e <em>&lt;em&gt;</em><br>
+    depois, para fechar o elemento). Isto dará à linha uma ênfase em <br>
+    itálico! Você poderá ver as mudanças efetuadas no momento na área <br>
+    saída.
+    </p>
+    <p> Caso você cometa um erro, você pode usar o botão Resetar para<br>
+    desfazer a ação incorreta. Se você realmente não souber o que fazer,<br>
+    pressione o botão<em> Mostrar solução</em> para visualizar a resposta.</p>
+    <br>
+    <P> Caso você cometa um erro, você pode usar o botão <em>Resetar</em> para desfazer a ação incorreta. Se você<br>
+    realmente não souber o que fazer, pressione o botão <em>Mostrar solução</em> para visualizar a resposta.</P>
+    <h3><strong>Aprendizado ativo: Criando seu primeiro HTML
+    elemento HTML </strong></h3>
+
+    <p>Edite a linha abaixo <em>Entrada </em>colocando-a as tags <em>&lt;em&gt;</em>e <em>&lt;em&gt;</em> (adicione o  <em>&lt;em&gt;</em><br>
+    antes para abrir o elemento, e <em>&lt;em&gt;</em> depois, para fechar o elemento). Isto dará à linha uma ênfase em <br>
+    em itálico! Você poderá ver as mudanças efetuadas no momento na área <em>Saída</em>.</p>
+    <p>Caso voc~e cometa um erro, você pode usar o botão <em>Resetar</em>  para desfazer a ação incorreta. Se você<br>
+    realmente não souber o que fazer, pressione o botão <em>Mostrar</em> solução para visualizar a resposta.</p>
+    <h3><strong>Aninhando Elementos</strong></h3>
+
+    <p> Elementos podem ser inseriddos dentro de outros elementos --- isto é chamado de <b>Aninhamento</b>. Se <br>
+    nós quisermos dizer que nosso gato é <strong>Muito</strong> mal-Humorado, nós poderemos envolver a palavra <br>
+    "muito" com o elemento &lt;strong&gt;,que significa enfatiza fortemente a palavra:</p>
+    <p> No entando, voc~e precisa garantir que seus elementos estejam adequadamente aninhados: no<br>
+    exemplo acima nós abrirmos o elemento <em>p</em> primeiro, e então o elemento<em>Strong</em>, portanto temos que <br>
+    fechar o elemento <em>strong</em> primeiro, dpeois o <em>p</em>. O código a seguir está errado:</p>
+    <p>Os elementos devem abrir e fechar corretamente para que eles fiquem claramente dentro ou fora do<br>
+    outro. Caso eles se sobreponham, como no exemplo acima, então o seu navegador tentará adivinhar<br>
+    o que você quis dizer, e talvez você obtenha resultados inesperados. Então não faça isso!</p>
+    <h3><strong>Elementos em bloco versus elementos inline</strong></h3>
+    <ul>
+    <li>Há duas categorias importantes no HTML, que você precisa conhecer -- eles aparecerão em uma nova linha<br>
+    logo após qualquer elemento que venha antes dele, e qualquer conteúdo depois de um elemento<br>
+    em bloco também aparecerá em uma nova linha. Elementos em bloco geralmente são elementos<br>
+    estruturais na página que representam, por exemplo: parágrafos, listas, menus de navegação,<br>
+    rodapés etc. um elemento em bloco não seria aninhado dentro de um elemento inline, mas pode,<br>
+    ser aninhado dentro de outro elemento em bloco.</li>
+    <li>Elementos inline (na linha) são aqueles que estão contidos dentro de elementos em bloco<br>
+    envolvem apenas pequenas partes do conteúdo do documento e não parágrados inteiros ou<br>
+    agrupamentos de conteúdo. Um elemento inline não fará com que uma nova linha apareça no<br>
+    documento: os elementos inline gralmente aparecem dentro de um parágrafo de texto, por <br>
+    exemplo: um elemento &lt;a&gt;(hyperlink) ou elementos de ênfase como &lt;em&gt; ou &lt;strong&gt;.</li>
+    <p></p>Veja o seguinte exemplo:</p.>
+    <p>O elemetento <em>&lt;em&gt;</em> é inline, então como você pode ver abaixo, os três primeiros elementos ficam na<br>
+    mesma linha uns dos utros sem espaço entre eles. O<em>&lt;p&gt;</em>, por outro lado, é um elemento em bloco,<br>
+    então cada elementto aparece em uma nova linha, com espaço acima e abaixo de cada um (o <br>
+    espaçamento é devido à <em>estiliza~ção CSS</em>padrão que o browser aplica aos parágrafos).
+    </p>
+    <h3><strong>Elementos Vazios</strong></h3>
+    <p>Nem todos os elementos seguem o parão acima de ; tag de abertura, conteúdo , tag de fechamento.<br>
+    Alguns elementos consistem apenas de uma única tag, que é geralmente usada para <br>
+    inserir/incorporar algo no documento no lugar em que ele é incluído. Por exemplo, o elemento <em>&lt;img&gt;</em><br>
+    insere uma imagem em uma página na posição em que ele é incluído:
+    </p>
+    <h3><strong>Atributos</strong></h3>
+    <p>Elementos também podem conter atributos, que se apresentam da seguinte forma:</p>
+    <p> Atributos contém informação extra sobre o elemento, mas que você não deseja que apareça no <br>
+    conteúdo. Neste caso, o atributo <em>class</em>permite  que você dê ao elemento um nome de identificação,<br>
+    que  pode ser usada mais tarde para direcionar informação de estilo ao elemento e outras coisas.</p>
+    <p> Um atributo deve conter:</p>
+    <ol>
+    <li>Um espaço entre ele e o nome do elemento( ou o atributo anterior, caso o elemento já contenha<br>
+    um ou mais atributos)</li>
+    <li>O nome do atributo seguido por um sinal de igualdade.</li>
+    <li>Um valor de atributo, com aspas de abertura e fechamento em volta dele</li>
+
+    </ol>
+    <h3><strong>Aprendizado ativo: Adicionando atributos a um elemento</strong></h3>
+    <p>outro exemplo de um elemento é<em>&lt;a&gt;</em>---- isso significa "ancora" e fará com que a parte do texto que <br>
+    ele envolve vire um link. Isso pode ter vários atributos, mas o mais comuns são os seguintes:</p>
+    <ul>
+    <li>O valor desse atributo especifica o endereço da web para o qual você deseja que o link aponte;<br>
+    onde o navegador irá quando o link for clicado. Por exemplo:<br>
+    <em>href="https://www.mozilla.org/"</em></li>
+    <li><em>title</em>: O atributo <em>title</em>especifica uma informação extra sobre o link, assim como o assunto<br>
+    da página que está sendo linkada. Por exemplo<em>title="Homepage da Mozilla"</em> Isto será<br>
+    exibido como uma tooltip (dica de contexto) quando passarmos o mouse sobre o link.</li>
+    </ul>
+    <p>Edite a linha abaixo na área de Entrada para transformá-la em um link para o seu site favorito.</p>
+    <ol>
+    <li>Primeiro, adicione o elemento <em>&lt;a&gt;.</li>
+    <li>Segundo, adicione o atributo <em>href</em>e o atributo <em>title</em></li>
+    <li>Por último, especifique o atributo <em>target</em>para abrir o link em uma nova aba.</li>
+    </ol>
+    <p> você poderá ver as atualizações das alterações ao vivo na área saída . Você deve ver um link que <br>
+    quando passa o mouse sobre ele, exibe o valor do atributo<em>title</em>e, quando clicado, navega para o<br>
+    endereço da web no atributo<em>href</em>Lembre-se de que você precisa incluir um espaço entre o nome<br>
+    do elemento e cada atributo.</p>
+
+    <p>Caso você cometa um erro, você poderá desfazê-lo usando o botão <em>Reset ar</em>. Caso você realmente
+    não saiba como fazer, pressione o botão<em> Mostrar </em>solução para ver a resposta.</p>
+
+    <h3><strong>Atributos Booleanos</strong></h3>
+    <p>Às vezes você verá atributos escritos sem valores — isso é permitido nos chamados atributos<br>
+    boleanos, e eles podem ter somente um valor, que é geralmente o mesmo nome do atributo. Por <br>
+    exemplo, o atributo <em>disabled</em>você pode atribuir para os elementos de entrada de formulários, se<br>
+    desejar que estes estejam desativados (acinzentados), para que o usuário não possa inserir nenhum<br>
+    dado neles. </p>
+    <p>De forma abreviada, é perfeitamente permitido escrever isso da seguinte maneira (também incluímos<br>
+    um elemento de entrada de formulário não desativado para referência, para dar uma idéia do que está<br>
+    acontecendo):
+    </p>
+
+    <h3><strong>Omitindo as aspas dos valores do atributo</strong></h3>
+    <p>Olhando a World Wide Web (internet), você encontrará todos os tipos de estilos de marcação HTML,<br>
+    incluindo valores de atributos sem as aspas. Isso é permitido em algumas circunstâncias, mas irá<br>
+    quebrar sua marcação em outras. Por exemplo, se voltarmos ao exemplo anterior de link , nós<br>
+    podemos escrever a versão básica deste somente com o atributo<em>href</em>, da seguinte forma:
+    </p>
+    <p>No entanto, assim que adicionamos o atributo<em>title</em>,neste elemento, a marcação resultará em erro:<br>
+    <p>Neste ponto, o navegador irá interpretar errado sua marcação, de modo a pensar que o atributo<br>
+    <em></em>title</em> trata-se, na verdade, de três atributos: o atributo <em>title</em> com o valor "The", e dois atributos<br>
+    boleanos, <em>Mozilla</em> e <em>homepage</em>. Esta obviamente não era a intenção e irá causar erros ou um<br>
+    comportamento inesperado no código, assim como visto no exemplo abaixo. Tente colocar o mouse<br>
+    em cima do link para visualizar qual é o título que aparece!
+    Nossa recomendação é sempre incluir as aspas nos valores dos atributos — isto evita inúmeros<br>
+    problemas, além de resultar em um código mais legível.
+    </p>
+    <h3><strong>Aspas simples ou duplas</strong></h3>
+    <P>Você pode perceber que os valores dos atributos exemplificados neste artigo estão todos com aspas <br>
+    duplas, mas você poderá ver aspas simples no HTML de algumas pessoas. Esta é puramente uma <br>
+    questão de estilo e você pode se sentir livre para escolher qual prefere. As duas linhas de código a <br>
+    seguir são equivalentes:</P>
+    <p>Entretanto, você deve se certificar de não misturar os dois tipos de aspas juntos. O exemplo a seguir está errado!</p>
+    <p>Se utilizar um tipo de aspas no seu HTML, você pode inserir o outro tipo de aspas no texto, por exemplo, que não ocorrerá erro, desta forma:</p>
+    <p>No entanto, se você quiser incluir aspas, dentro de aspas onde ambas as aspas são do mesmo tipo<br>
+    (aspas simples ou aspas duplas), será necessário usar entidades HTML para as aspas. Por exemplo,<br>
+    isso irá quebrar:</p>
+    <h3><strong>Anatomia de um documento HTML</strong></h3>
+    <p>Já vimos os conceitos básicos dos elementos individuais do HTML, mas eles não são muito úteis <br>
+    sozinhos, Vamos aprender co<mo estes elementos individuais são combinados entre si para criar uma <br>
+    página HTML inteira:<br>
+    Neste código nós temos:
+    </p>
+    <ol>
+    <li><em>&lt;!Doctype html&gt;</em>: Odoctype. Nas névoas do tempo, quando o HTML era recente (por volta de <br>
+    1991/2), doctypes funcionavam como links para uma série de regras as quais uma página HTML<br>
+    tinha que seguir para ser considerada uma página com um bom HTML,o que poderia significar a <br>
+    verificação automática de erros e outras coisas úteis. Ele costumava ser assim:</li>
+
+    No entanto, atualmente, ninguém se importa com eles, e eles são realmente apenas um artefato<br>
+    histórico que precisa ser incluído para que tudo funcione corretamente.&lt;!Doctype html&gt; é a <br>
+    menor cadeia de caracteres que conta como um doctype válido; é tudo o que você realmente <br>
+    precisa saber.
+    <li><em>&lt;html&gt;&lt;/html&gt;:</em>O elemento &lt;html&gt; envolve o conteúdo da página inteira e é conhecido como <br>
+    o "elemento raiz" da página HTML.</li>
+    <li><em>&lt;head&gt;&lt;/head&gt;:</em>O elemento &lt;head&gt; atua como um container para todo o conteúdo da página<br>
+    HTML que não é visível para os visitantes do site. Isso inclui palavras-chave e a descrição da<br>
+    página que você quer que apareça nos resultados de busca, o CSS para estilizar o conteúdo da página <br>
+    (apesar de ser recomendado faze-lo num aquivo separado), declaração de conjunto de <br>
+     caracteres, e etc. Você aprenderá mais sobre isso no próximo artigo da série..</li>
+    <li>&lt;title&gt;&lt;/title&gt;: O elemento &lt;title&gt; Este elemento define o tipo da codificação dos caracteres que o<br>
+    seu documento deve usar, neste caso , para o tipo UTF-8, que inclui a maioria dos caracteres das <br>
+    linguas humanas escritas. Essencialmente, ele consegue lidar com qualquer tipo de conteúdo <br>
+    textual que você puder colocar no documento. Não há motivos para não indicar essa informação<br>
+    e esse elemento ajuda a evitar vários problemas na sua página..</li>
+    <li>&lt;body&gt;&lt;/body&gt;: O elemento &lt;body&gt; contém todo o conteúdo que você quer mostrar aos<br>
+    usuários quando eles visitarem sua página, como texto, imagens, vídeos, jogos, faixas de áudio<br>
+    reproduzíveis, ou qualquer outra coisa.</li>
+    </ol>
+    <h3><strong>Aprendizado ativo: Adicionando alguns recursos ao documento HTML</strong></h3>
+    <p>Se você quiser experimentar como funciona um documento HTML no seu computador, você pode:</p>
+    <ol>
+    <li>Copiar o exemplo de página HTML mostrada acima.</li>
+    <li>Criar um novo documento em seu editor de texto.</li>
+    <li>Colar o código no novo arquivo de texto.</li>
+    <li>Salvar o arquivo com o nome <em>index.html</em>.</li>
+    </ol>
+    <p>Você pode abrir este arquivo no navegador para ver como o código renderizado se apresenta, e <br>
+    então, editar o código e atualizar a página no navegador para ver o resultado com as mudanças. <br>
+    Inicialmente será exibido assim:
+    Neste exercício, você pode editar o código localmente em seu computador, com descrito acima, ou <br>
+    você pode editá-lo na janela de exemplo editável abaixo (esta janela editável representa apenas o<br>
+    conteúdo do elemento <em>&lt;body&gt;</em> , neste caso). Nós gostaríamos que você seguisse as seguintes etapas:<br></p>
+    <ul>
+    <li>Logo abaixo da tag de abertura &lt;body&gt;, adicione um título principal para o documento. Isso <br>
+    deve estar dentro da tag de abertura &lt;h1&gt; e da tag de fechamento &lt;/h1&gt; .</li>
+    <li>Edite o conteúdo do parágrafo para incluir algum texto sobre algo de seu interesse.</li>
+    <li>Faça com que todas as palavras importantes sejam destacadas em negrito, colocando-as dentro <br>
+    da tag de abertura &lt;strong&gt; e da tag de fechamento &lt;/strong&gt; .</li>
+    <li>Adicione um link ao seu parágrafo, conforme explicado anteriormente neste artigo.</li>  
+    <li>conforme explicado anteriormente no artigo. Você receberá pontos de bônus se conseguir <br>
+    vincular a uma imagem diferente (localmente no seu computador ou em outro lugar da web).</li>
+    <p>Caso você cometa um erro, você poderá desfazê-lo usando o botão Resetar. Caso você realmente
+    não saiba como fazer, pressione o botão Mostrar solução para ver a resposta.</p>
+    <h3><strong>Espaços em branco no HTML</strong></h3>
+    <p>Nos exemplos anteriores, você pode ter percebido a presença de espaços em branco nos códigos — <br>
+    isto não é necessário; os dois trechos de códigos a seguir são equivalentes<br>
+    Não importa quantos espaços em branco você use (que pode incluir caracteres de espaço, mas<br>
+    também quebras de linha), o analisador de HTML reduz cada um deles em um único espaço ao <br>
+    renderizar o código. Então, por que espaço em branco? A resposta é legibilidade — é muito mais fácil<br>
+    entender o que está acontecendo no seu código, se você o tiver bem formatado, e não apenas <br>
+    agrupado em uma grande confusão. Em nosso HTML, cada elemento aninhado é indentado em dois <br>
+    espaços a mais do que aquele em que está localizado. Depende de você que estilo de formatação<br>
+    você usa (quantos espaços para cada nível de recuo, por exemplo), mas considere formatá-lo.</p>
+    <h3><strong>Referências de entidades: incluindo caracteres especiais no HTML</strong></h3>
+    <p>No HTML, os caracteres &lt;, &gt;, &quot;, &apos; e o &amp; são caracteres especiais. Eles fazem parte da própria<br>
+    sintaxe HTML; portanto, como você inclui um desses caracteres no seu texto? Por exemplo, se você <br>
+    realmente deseja usar um e comercial ou sinal de menor que, e não tenha ele interpretado como código.<br>
+    Temos que usar referências de caracteres — códigos especiais que representam caracteres e podem <br>
+    ser usados nessas circunstâncias. Cada referência de caractere é iniciada com um e comercial (&) e<br>
+    finalizada por um ponto e vírgula (;).<br>
+    No exemplo abaixo, você pode ver dois parágrafos, que estão falando sobre tecnologias da web:<br>
+    Na saída ao vivo abaixo, você pode ver que o primeiro parágrafo deu errado, porque o navegador<br>
+    pensa que a segunda instância de <p> está iniciando um novo parágrafo. O segundo parágrafo <br>
+    parece bom, porque substituímos os parênteses angulares por referências de caracteres.</p>
+    <h3><strong>Comentários no HTML</strong></h3>   
+    <p>Em HTML, assim como na maioria das linguagens de programação, há um mecanismo para <br>
+    escrevermos comentários no código — comentários são ignorados pelo navegador e são invisíveis<br>
+    para o usuário, seu propósito é permitir a inclusão de comentários para descrever como o código<br>
+    funciona, especificar o que cada parte dele faz, e por ai vai. Isso pode ser muito útil se você retornar<br>
+    a uma base de código em que não trabalhou há muito tempo e não se lembrar do que fez — ou se<br>
+    você entregar seu código para outra pessoa trabalhar.<br>
+    Para transformar uma seção do conteúdo HTML em um comentário, você precisa agrupá-lo nos marcadores especiais &lt;!-- e --&gt;, por exemplo:</p>
+<p>Eu não estou dentro de um comentário</p>
+
+<!-- <p>Eu estou!, aproveitando o comentário rs , foi legal fazer o exercício e fico feliz que sinto que estou aprendendo pouco a pouco, se você leu até aqui, que Deus 
+    te abençoe.
+</p> -->
+
+
+        </p>
+    </body>
 </html>
